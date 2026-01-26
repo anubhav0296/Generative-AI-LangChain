@@ -62,12 +62,12 @@ Chain: Demonstrates the evolution from LLMChain to the newer LCEL (LangChain Exp
 Create a .env file and populate the keys relevant to the folder you are exploring:
 
 Bash
-# Core Keys
+### Core Keys
 OPENAI_API_KEY="sk-..."
 GROQ_API_KEY="gsk_..."
 HF_TOKEN="hf_..."
 
-# Database Keys
+### Database Keys
 ASTRA_DB_APPLICATION_TOKEN="AstraCS:..."
 ASTRA_DB_ID="your-uuid-here"
 2. Selective Installation
