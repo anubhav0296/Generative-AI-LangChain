@@ -14,6 +14,7 @@ Most implementations in this repo follow this standardized RAG (Retrieval-Augmen
 
 5. Retrieve: LangChain Chains (create_retrieval_chain).
 
+
 🛠 Detailed Folder Analysis
 1. ⚡ Groq (/groq)
 Focuses on the Groq Inference Engine for near-instant responses.
