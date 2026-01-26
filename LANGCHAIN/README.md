@@ -15,16 +15,15 @@ Most implementations in this repo follow this standardized RAG (Retrieval-Augmen
 5. Retrieve: LangChain Chains (create_retrieval_chain).
 
 
-🗺️ Project Navigation MatrixUse this table to find the specific tech stack you want to implement.
-FolderTech StackLLMVector DBKey Feature
-⚡ groqGroq InferenceLlama3 / MixtralAstraDBHigh-speed Cloud RAG
-🤗 huggingfaceHF HubMistral / GemmaFAISS100% Open Source
-🤖 agentsLangChain AgentsOpenAI / GroqToolsSearch, Arxiv, Wiki
-🚀 openaiOpenAI APIGPT-4o / GPT-3.5ChromaDBIndustry Standard RAG
-📦 objectboxObjectBoxLlama3ObjectBoxOn-device Edge DB
-🏗️ ragAdvanced RAGMultipleFAISS/ChromaMulti-Doc Splitting
-🌐 apiLangServeVariousN/AFastAPI Endpoints
-💬 chatbotConversational UIVariousMemoryStreamlit Interface
+Folder	Tech Stack	LLM	Vector DB	Key Feature
+⚡ groq	Groq Inference	Llama3 / Mixtral	AstraDB	Ultra-Fast Cloud RAG
+🤗 huggingface	HF Hub	Mistral / Gemma	FAISS	100% Open Source
+🤖 agents	LangChain Agents	OpenAI / Groq	Tools	Search, Arxiv, Wiki
+🚀 openai	OpenAI API	GPT-4o / 3.5	ChromaDB	Industry Standard
+📦 objectbox	ObjectBox	Llama3	ObjectBox	On-device Edge DB
+🏗️ rag	Advanced RAG	Multiple	FAISS/Chroma	Multi-Doc Splitting
+🌐 api	LangServe	Various	N/A	FastAPI Endpoints
+💬 chatbot	Conversational	Various	Memory	Streamlit UI
 
 
 🛠 Detailed Folder Analysis
