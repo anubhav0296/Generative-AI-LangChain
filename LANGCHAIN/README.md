@@ -97,4 +97,3 @@ A minimal set of packages used across folders:
 pip install langchain langchain-community langchain-openai langchain-groq cassio faiss-cpu objectbox
 ```
 
-Note: Individual folders may include their own `requirements.txt` or extra dependencies (e.g., huggingface-hub, Ollama client, Groq SDK). Install per-folder requirements where applicable.
