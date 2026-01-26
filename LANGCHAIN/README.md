@@ -98,34 +98,3 @@ pip install langchain langchain-community langchain-openai langchain-groq cassio
 ```
 
 Note: Individual folders may include their own `requirements.txt` or extra dependencies (e.g., huggingface-hub, Ollama client, Groq SDK). Install per-folder requirements where applicable.
-
----
-
-## Usage notes
-
-- Check each folder for example scripts and folder-specific instructions.  
-- Many examples expect a populated `.env` file with the relevant API keys and database tokens.  
-- For local FAISS experiments, ensure system memory and CPU resources are sufficient for embedding and indexing large corpora.  
-- When deploying to production (Groq, Astra, ObjectBox), consult the provider docs for best practices on connection strings, credentials, and scaling.
-
----
-
-## Contributing
-
-Contributions, issues, and suggestions are welcome. If you add examples, please:
-- Keep code examples minimal and well-documented.
-- Add or update a folder-level README if you introduce new workflows.
-- Avoid committing secrets or large model artifacts.
-
----
-
-## License
-
-This repository follows the license specified at the project root. Check the LICENSE file for details.
-
----
-
-If you'd like, I can:
-- Open a pull request with this updated README,
-- or produce a diff/patch you can apply locally.
-Which would you prefer?
