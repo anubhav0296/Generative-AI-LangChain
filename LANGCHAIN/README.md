@@ -67,3 +67,23 @@ These folders serve as the architectural foundation.
 RAG: Shows how to handle PDFDirectoryLoaders and PyPDF to talk to your own documents.
 
 Chain: Demonstrates the evolution from LLMChain to the newer LCEL (LangChain Expression Language).
+
+
+🚀 Quick Setup Guide
+1. Environment Configuration
+Create a .env file and populate the keys relevant to the folder you are exploring:
+
+Bash
+# Core Keys
+OPENAI_API_KEY="sk-..."
+GROQ_API_KEY="gsk_..."
+HF_TOKEN="hf_..."
+
+# Database Keys
+ASTRA_DB_APPLICATION_TOKEN="AstraCS:..."
+ASTRA_DB_ID="your-uuid-here"
+2. Selective Installation
+Each folder contains its own requirements, but you can install the core stack here:
+
+Bash
+pip install langchain langchain-community langchain-openai langchain-groq cassio faiss-cpu objectbox
