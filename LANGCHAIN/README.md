@@ -58,18 +58,20 @@ Chain: Demonstrates the evolution from LLMChain to the newer LCEL (LangChain Exp
 
 
 🚀 Quick Setup Guide
+
 1. Environment Configuration
 Create a .env file and populate the keys relevant to the folder you are exploring:
 
 Bash
-# Core Keys
+<!-- Core keys -->
 OPENAI_API_KEY="sk-..."
 GROQ_API_KEY="gsk_..."
 HF_TOKEN="hf_..."
 
-# Database Keys
-ASTRA_DB_APPLICATION_TOKEN="AstraCS:..."
+<!-- Database Keys -->
+ASTRA_DB_APPLICATION_TOKEN="AstraCS:..."\n
 ASTRA_DB_ID="your-uuid-here"
+
 2. Selective Installation
 Each folder contains its own requirements, but you can install the core stack here:
 
